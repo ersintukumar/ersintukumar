@@ -31,7 +31,6 @@ Passionate about transforming data into meaningful insights, building intelligen
 - 🎓 B.Tech in Computer Science & Engineering
 - 📊 Aspiring Data Analyst
 - 🤖 Passionate about Artificial Intelligence & Data Science
-- 💻 Learning Full Stack Development
 - 🐍 Python Programmer
 - 🗄 Learning SQL & Database Management
 - 📈 Interested in Business Intelligence & Data Visualization
@@ -50,7 +49,6 @@ Passionate about transforming data into meaningful insights, building intelligen
 - Power BI
 - Excel for Data Analytics
 - Git & GitHub
-- Full Stack Web Development
 
 ---
 
