@@ -1,3 +1,9 @@
+<p align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&text=Er.%20Sintu%20Kumar&fontSize=48&fontAlign=50&fontAlignY=38&color=gradient&desc=Computer%20Science%20Engineer%20|%20Data%20Analyst%20|%20AI%20Enthusiast&descAlign=50&descAlignY=58"/>
+
+</p>
+
 <!-- ========================================================= -->
 <!--               PREMIUM GITHUB PROFILE README               -->
 <!--                     PART - 1 (HEADER)                     -->
@@ -575,3 +581,102 @@ and connect with me on LinkedIn.
 <!-- ========================================================= -->
 <!--                END OF README                              -->
 <!-- ========================================================= -->
+
+<!-- ========================================================= -->
+<!--                PART - 6 PREMIUM UPGRADE                   -->
+<!-- ========================================================= -->
+
+# 💻 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode"/>
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank"/>
+</a>
+
+<a href="https://auth.geeksforgeeks.org/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-0F9D58?style=for-the-badge&logo=geeksforgeeks"/>
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge"/>
+</a>
+
+</div>
+
+---
+
+# 📚 Currently Exploring
+
+🐍 Python
+
+📊 Data Analytics
+
+🤖 Artificial Intelligence
+
+🧠 Machine Learning
+
+🌐 Full Stack Development
+
+📈 Power BI
+
+---
+
+# 🎯 2026 Targets
+
+✅ 100+ GitHub Commits
+
+✅ 50+ Python Programs
+
+✅ 20+ SQL Projects
+
+✅ 15+ Power BI Dashboards
+
+✅ 10+ AI Projects
+
+✅ Open Source Contributions
+
+---
+
+# 📅 Daily Routine
+
+🌞 Learn New Concepts
+
+💻 Build Projects
+
+📖 Read Documentation
+
+🚀 Push Code to GitHub
+
+📊 Improve Every Day
+
+---
+
+# 💎 Developer Principles
+
+✔ Write Clean Code
+
+✔ Learn Continuously
+
+✔ Build Practical Projects
+
+✔ Solve Real Problems
+
+✔ Share Knowledge
+
+---
+
+# 🌍 Portfolio
+
+🚧 Portfolio Website Coming Soon...
+
+---
+
+# 📄 Resume
+
+📄 Resume Coming Soon...
+
