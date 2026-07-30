@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Er. Sintu Kumar</h1>
 
 <h3 align="center">
-Computer Science Engineer | Data Analyst | AI Enthusiast | Aspiring Software Engineer
+Computer Science Engineer | Data Analyst | AI Enthusiast 
 </h3>
 
 <p align="center">
