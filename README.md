@@ -189,8 +189,6 @@ My goal is to become a highly skilled **Data Analyst**, **AI Engineer**, and **S
 - 📊 Data Analytics
 - 🤖 Artificial Intelligence
 - 🧠 Machine Learning
-- 💻 Software Development
-- 🌐 Web Development
 - 📈 Business Intelligence
 - 🚀 Problem Solving
 
@@ -450,13 +448,11 @@ Worked on learning and practical implementation of:
 - 🗄 SQL & Database Management
 - 🤖 Artificial Intelligence
 - 📈 Power BI Dashboards
-- 💻 Software Development
-
 ---
 
 # 🌟 Profile Summary
 
-> Passionate Computer Science Engineering student focused on **Data Analytics, Artificial Intelligence, Python, SQL, and Software Development**. Continuously learning, building projects, and preparing for opportunities in top technology companies.
+> Passionate Computer Science Engineering student focused on **Data Analytics, Artificial Intelligence, Python,And SQL,**. Continuously learning, building projects, and preparing for opportunities in top technology companies.
 
 <!-- ===================== END OF PART 4 ===================== -->
 
@@ -528,7 +524,7 @@ Worked on learning and practical implementation of:
 
 ✔ Clean Code
 
-✔ Problem Solving
+✔ Solution Design, Challenge Navigation, aur Value Creation
 
 ✔ Team Collaboration
 
@@ -613,8 +609,6 @@ and connect with me on LinkedIn.
 🤖 Artificial Intelligence
 
 🧠 Machine Learning
-
-🌐 Full Stack Development
 
 📈 Power BI
 
