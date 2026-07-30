@@ -1,182 +1,97 @@
-<h1 align="center">Hi 👋, I'm Er. Sintu Kumar</h1>
+<!-- ========================================================= -->
+<!--               PREMIUM GITHUB PROFILE README               -->
+<!--                     PART - 1 (HEADER)                     -->
+<!-- ========================================================= -->
 
-<h3 align="center">
-Computer Science Engineer | Data Analyst | AI Enthusiast 
-</h3>
+<div align="center">
 
-<p align="center">
-Passionate about transforming data into meaningful insights, building intelligent solutions, and continuously learning modern technologies.
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F2027,50:203A43,100:2C5364&text=Er.%20Sintu%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=40&desc=Data%20Analyst%20%7C%20AI%20Enthusiast%20%7C%20Computer%20Science%20Engineer&descAlignY=60&animation=fadeIn"/>
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=ersintukumar&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
+</div>
+
+<div align="center">
+
+# Hi 👋 I'm Er. Sintu Kumar
+
+### 💻 Computer Science Engineer
+### 📊 Aspiring Data Analyst
+### 🤖 AI Enthusiast
+### 🚀 Future Software Engineer
+
+</div>
+
+---
+
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile!;Computer+Science+Engineer;Aspiring+Data+Analyst;Artificial+Intelligence+Enthusiast;Python+Developer;SQL+Learner;Always+Learning+New+Technologies)](https://git.io/typing-svg)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+🎓 B.Tech in Computer Science & Engineering
+
+💻 Passionate about Programming & Software Development
+
+📊 Learning Data Analytics
+
+🤖 Exploring Artificial Intelligence & Machine Learning
+
+🐍 Python Programmer
+
+🗄 Learning SQL & Database Management
+
+📈 Interested in Business Intelligence
+
+🚀 Building Practical Projects
+
+🌱 Learning Every Day
+
+---
+
+## 🎯 Career Objective
+
+My goal is to become a highly skilled **Data Analyst**, **AI Engineer**, and **Software Engineer** by continuously learning modern technologies, solving real-world problems, and contributing to impactful projects.
+
+---
+
+## 🌐 Connect With Me
 
 <p align="center">
 
 <a href="https://github.com/ersintukumar">
-<img src="https://img.shields.io/github/followers/ersintukumar?style=for-the-badge&logo=github&label=Followers"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <a href="https://www.linkedin.com/in/sintu-kumar-data-analyst/">
-<img src="https://img.shields.io/badge/LinkedIn-Er%20Sintu%20Kumar-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Er%20Sintu%20Kumar-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 </p>
 
 ---
 
-# 👨‍💻 About Me
-
-- 🎓 B.Tech in Computer Science & Engineering
-- 📊 Aspiring Data Analyst
-- 🤖 Passionate about Artificial Intelligence & Data Science
-- 🐍 Python Programmer
-- 🗄 Learning SQL & Database Management
-- 📈 Interested in Business Intelligence & Data Visualization
-- 🚀 Building practical projects to solve real-world problems
-- 🌱 Always learning new technologies
-
----
-
-# 🚀 Currently Learning
-
-- Python
-- SQL & MySQL
-- Data Analytics
-- Machine Learning
-- Artificial Intelligence
-- Power BI
-- Excel for Data Analytics
-- Git & GitHub
-
----
-
-# 💻 Tech Stack
+## 👀 Profile Visitors
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,html,css,javascript"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/Data%20Analytics-blue?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-purple?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Machine%20Learning-orange?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=ersintukumar&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
 
 </p>
 
 ---
 
-# 📂 Featured Projects
+## 💬 Quote
 
-### 📊 Data Analytics Projects
-
-Python, SQL, Excel and Power BI based real-world data analysis projects.
-
-🔗 Coming Soon...
+> **"Success comes from continuous learning, consistency, and building real-world solutions."**
 
 ---
 
-### 🤖 Artificial Intelligence Projects
+## ⚡ Fun Fact
 
-AI-based applications and intelligent automation.
+💡 I believe learning never stops, and every project is a new opportunity to improve.
 
-🔗 Coming Soon...
-
----
-
-### 🗄 SQL Projects
-
-Database Design, CRUD Operations, Joins, Views and Stored Procedures.
-
-🔗 Coming Soon...
-
----
-
-### 🐍 Python Projects
-
-Automation, scripting and problem solving using Python.
-
-🔗 Coming Soon...
-
----
-
-# 📜 Certifications
-
-- ✅ English for Common Interactions in the Workplace – Coursera
-- ✅ Data Science with Python Training
-- ✅ Data Analyst Internship
-- 🔄 More Certifications Coming Soon...
-
----
-
-# 📊 GitHub Statistics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ersintukumar&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ersintukumar&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=ersintukumar&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ersintukumar&theme=tokyonight&no-frame=true&margin-w=15"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ersintukumar&theme=tokyo-night&hide_border=true"/>
-
-</p>
-
----
-
-# 🎯 Career Objective
-
-I aspire to build a successful career as a **Data Analyst, AI Engineer, and Software Engineer** by continuously improving my technical skills, building impactful projects, and solving real-world business challenges using data and technology.
-
----
-
-# 📫 Connect With Me
-
-### 💼 LinkedIn
-
-https://www.linkedin.com/in/sintu-kumar-data-analyst/
-
-### 🐙 GitHub
-
-https://github.com/ersintukumar
-
----
-
-# 💙 Thanks for Visiting!
-
-⭐ If you like my work, don't forget to **Star** my repositories and connect with me on LinkedIn.
-
-🚀 **Learn • Build • Innovate • Grow**
+<!-- ===================== END OF PART 1 ===================== -->
