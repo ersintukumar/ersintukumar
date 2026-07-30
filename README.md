@@ -1,9 +1,3 @@
-<p align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&text=Er.%20Sintu%20Kumar&fontSize=48&fontAlign=50&fontAlignY=38&color=gradient&desc=Computer%20Science%20Engineer%20|%20Data%20Analyst%20|%20AI%20Enthusiast&descAlign=50&descAlignY=58"/>
-
-</p>
-
 <!-- ========================================================= -->
 <!--               PREMIUM GITHUB PROFILE README               -->
 <!--                     PART - 1 (HEADER)                     -->
