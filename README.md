@@ -489,13 +489,9 @@ Worked on learning and practical implementation of:
 
 ✔ Data Analyst Internship
 
-✔ Software Development Internship
-
 ✔ Artificial Intelligence Projects
 
 ✔ Open Source Contributions
-
-✔ Entry-Level Software Engineer Roles
 
 ✔ Collaboration on Real-World Projects
 
