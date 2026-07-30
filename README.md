@@ -104,14 +104,6 @@ Database Design, CRUD Operations, Joins, Views and Stored Procedures.
 
 ---
 
-### 🌐 Full Stack Web Development
-
-Responsive websites and web applications.
-
-🔗 Coming Soon...
-
----
-
 ### 🐍 Python Projects
 
 Automation, scripting and problem solving using Python.
